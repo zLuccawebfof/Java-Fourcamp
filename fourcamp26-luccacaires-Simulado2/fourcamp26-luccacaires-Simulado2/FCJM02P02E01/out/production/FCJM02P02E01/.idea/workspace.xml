@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f8c2d4eb-acec-4af2-817c-95f981f0bc0f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Assinatura.java" beforeDir="false" afterPath="$PROJECT_DIR$/Assinatura.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PagamentoCartao.java" beforeDir="false" afterPath="$PROJECT_DIR$/PagamentoCartao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Plano.java" beforeDir="false" afterPath="$PROJECT_DIR$/Plano.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3BDNBMz21JdMaJ64D4yw5slWa0G" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;FCJM02P02E01&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/LuccaCairesBernardin/OneDrive - Foursys/Área de Trabalho/Java/fourcamp26-luccacaires/FCJM02P02E01/src&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f8c2d4eb-acec-4af2-817c-95f981f0bc0f" name="Changes" comment="" />
+      <created>1774019545041</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774019545041</updated>
+    </task>
+    <servers />
+  </component>
+</project>

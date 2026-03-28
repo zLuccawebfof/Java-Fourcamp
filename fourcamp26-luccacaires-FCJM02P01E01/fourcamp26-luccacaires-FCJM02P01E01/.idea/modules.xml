@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Capitulo6-Topico1/Capitulo6-Topico1.iml" filepath="$PROJECT_DIR$/Capitulo6-Topico1/Capitulo6-Topico1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJC05T01E3/FCJC05T01E3.iml" filepath="$PROJECT_DIR$/FCJC05T01E3/FCJC05T01E3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJC05T01E4/FCJC05T01E4.iml" filepath="$PROJECT_DIR$/FCJC05T01E4/FCJC05T01E4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJC05T04E1/FCJC05T04E1.iml" filepath="$PROJECT_DIR$/FCJC05T04E1/FCJC05T04E1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJC05T04E2/FCJC05T04E2.iml" filepath="$PROJECT_DIR$/FCJC05T04E2/FCJC05T04E2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJC05T05E1/FCJC05T05E1.iml" filepath="$PROJECT_DIR$/FCJC05T05E1/FCJC05T05E1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJC05T05E2/FCJC05T05E2.iml" filepath="$PROJECT_DIR$/FCJC05T05E2/FCJC05T05E2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJM04T01E01/FCJM04T01E01.iml" filepath="$PROJECT_DIR$/FCJM04T01E01/FCJM04T01E01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FCJM04T01E02/FCJM04T01E02.iml" filepath="$PROJECT_DIR$/FCJM04T01E02/FCJM04T01E02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/For/For.iml" filepath="$PROJECT_DIR$/For/For.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PROVA01M01/PROVA01M01.iml" filepath="$PROJECT_DIR$/PROVA01M01/PROVA01M01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PROVA01M1/PROVA01M1.iml" filepath="$PROJECT_DIR$/PROVA01M1/PROVA01M1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PROVA02M2/PROVA02M2.iml" filepath="$PROJECT_DIR$/PROVA02M2/PROVA02M2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prova/Prova.iml" filepath="$PROJECT_DIR$/Prova/Prova.iml" />
+      <module fileurl="file://$PROJECT_DIR$/enum/enum.iml" filepath="$PROJECT_DIR$/enum/enum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/fourcamp26-luccacaires.iml" filepath="$PROJECT_DIR$/.idea/fourcamp26-luccacaires.iml" />
+      <module fileurl="file://$PROJECT_DIR$/teste-media/teste-media.iml" filepath="$PROJECT_DIR$/teste-media/teste-media.iml" />
+    </modules>
+  </component>
+</project>
